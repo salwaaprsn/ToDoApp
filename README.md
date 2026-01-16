@@ -1,50 +1,124 @@
-# Welcome to your Expo app 👋
+# 📱 Aplikasi Todo List Berbasis Firebase
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📌 Deskripsi Aplikasi
 
-## Get started
+Aplikasi Todo List ini merupakan aplikasi sederhana yang dikembangkan
+dengan memanfaatkan Firebase sebagai backend. Aplikasi ini menggunakan
+Firebase Authentication untuk proses login dan register, Firestore Database
+sebagai media penyimpanan data todo, serta Firebase Storage untuk upload
+gambar pada setiap todo.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## ✨ Fitur Aplikasi
 
-2. Start the app
+- 🔐 Login dan Register menggunakan Firebase Authentication
+- ➕ Menambahkan data todo
+- ✏️ Mengedit data todo
+- 🗑️ Menghapus data todo
+- ✅ Menandai todo sebagai selesai (Done)
+- ⏳ Menandai todo sebagai belum selesai (Undone)
+- 🖼️ Upload gambar pada setiap todo
+- ☁️ Penyimpanan data menggunakan Firestore Database
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 📁 Struktur Folder Project
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+```text
+MyTodoApp
+├── .expo
+├── .vscode
+├── app
+├── assets
+├── components
+├── config
+│   └── firebase.ts
+├── constants
+├── hooks
+├── node_modules
+├── scripts
+├── src
+│   └── screens
+│       ├── HomeScreen.tsx
+│       ├── LoginScreen.tsx
+│       └── RegisterScreen.tsx
+├── .gitignore
+├── app.json
+├── App.tsx
+├── babel.config.js
+├── eslint.config.js
+├── expo-env.d.ts
+├── package-lock.json
+├── package.json
+├── README.md
+└── tsconfig.json
+```
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠️ Teknologi yang Digunakan
 
-## Get a fresh project
+- ⚛️ React / React Native / (Sesuaikan)
+- 🔥 Firebase Authentication
+- 🗄️ Firebase Firestore
+- ☁️ Firebase Storage
+- 🌐 JavaScript / TypeScript
 
-When you're ready, run:
+## ▶️ Cara Menjalankan Aplikasi
+
+1. Clone repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/salwaaprsn/ToDoApp.git
+cd ToDoApp
+```
+2. Install dependency
+
+```bash
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+3. Konfigurasi Firebase
 
-## Learn more
+Buat project di Firebase Console lalu aktifkan:
+- 🔐 Authentication (Email/Password)
+- 🗃️ Firestore Database
+- ☁️ Firebase Storage
+- Salin konfigurasi Firebase ke file firebase.js
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Jalankan project
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 🗃️ Perancangan Database
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Aplikasi ini menggunakan Firestore Database dengan satu koleksi utama
+bernama todos yang memiliki struktur sebagai berikut:
+
+- 🆔 id : string (Auto-generated)
+- 📝 title : string
+- 📄 description : string
+- ✅ status : "done" | "undone"
+- 🖼️ imageUrl : string
+- userId : string
+- ⏰ createdAt : timestamp
+
+---
+
+## 🔗 Link Terkait
+
+- **Video Demonstrasi:** [Tonton Demo](https://drive.google.com/file/d/1dmI-FCwWPgXXlG8seZbAihVQ4UHuIDLz/view?usp=drivesdk)
+
+---
+
+## 👩‍💻 Author
+
+Nama : Salwa Aprilia Santi
+
+NIM: 20230040141
+
+Kelas: TI23F
