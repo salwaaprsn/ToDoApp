@@ -58,7 +58,7 @@ MyTodoApp
 
 ## 🛠️ Teknologi yang Digunakan
 
-- ⚛️ React / React Native / (Sesuaikan)
+- ⚛️ React Native
 - 🔥 Firebase Authentication
 - 🗄️ Firebase Firestore
 - ☁️ Firebase Storage
@@ -94,20 +94,6 @@ npx expo start
 
 ---
 
-## 🗃️ Perancangan Database
-
-Aplikasi ini menggunakan Firestore Database dengan satu koleksi utama
-bernama todos yang memiliki struktur sebagai berikut:
-
-- 🆔 id : string (Auto-generated)
-- 📝 title : string
-- 📄 description : string
-- ✅ status : "done" | "undone"
-- 🖼️ imageUrl : string
-- userId : string
-- ⏰ createdAt : timestamp
-
----
 
 ## 🔗 Link Terkait
 
